@@ -1,0 +1,1 @@
+{"name":"Local: knightproblem","url":"e:\\DATA_STRUCTURE_AND_ALGORITHM\\CP TOPICS\\GRAPH_TREE\\BFS\\knightproblem.cpp","tests":[{"id":1759609550099,"input":"3\na1 h8\na1 c2\nh8 c3","output":"6\n1\n4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\DATA_STRUCTURE_AND_ALGORITHM\\CP TOPICS\\GRAPH_TREE\\BFS\\knightproblem.cpp","group":"local","local":true}
